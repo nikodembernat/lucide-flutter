@@ -219,7 +219,9 @@ class LucideIcons {
   static const IconData barChart = LucideIconData._(IconData(57450, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData barcode = LucideIconData._(IconData(58675, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData barrel = LucideIconData._(IconData(58997, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData baseball = LucideIconData._(IconData(59564, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData baseline = LucideIconData._(IconData(57989, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData basketball = LucideIconData._(IconData(59565, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData bath = LucideIconData._(IconData(58027, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData batteryCharging = LucideIconData._(IconData(57428, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData batteryExclamationPoint = LucideIconData._(IconData(58284, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -229,6 +231,7 @@ class LucideIcons {
   static const IconData batteryPlus = LucideIconData._(IconData(58942, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData batteryWarning = LucideIconData._(IconData(58284, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData battery = LucideIconData._(IconData(57427, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData beachBall = LucideIconData._(IconData(59566, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData beaker = LucideIconData._(IconData(57432, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData beanOff = LucideIconData._(IconData(58256, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData bean = LucideIconData._(IconData(58255, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -321,6 +324,7 @@ class LucideIcons {
   static const IconData bottleWine = LucideIconData._(IconData(59003, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData bowArrow = LucideIconData._(IconData(58974, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData bowlChopsticks = LucideIconData._(IconData(59543, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData bowling = LucideIconData._(IconData(59567, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData boxDashed = LucideIconData._(IconData(59515, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData boxSelect = LucideIconData._(IconData(57803, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData box = LucideIconData._(IconData(57441, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1007,6 +1011,8 @@ class LucideIcons {
   static const IconData folderX = LucideIconData._(IconData(58174, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData folder = LucideIconData._(IconData(57559, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData folders = LucideIconData._(IconData(58175, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData footballHelmet = LucideIconData._(IconData(59568, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData football = LucideIconData._(IconData(59569, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData footprints = LucideIconData._(IconData(58297, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData forkKnifeCrossed = LucideIconData._(IconData(58103, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData forkKnife = LucideIconData._(IconData(58102, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1075,6 +1081,7 @@ class LucideIcons {
   static const IconData globeX = LucideIconData._(IconData(59062, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData globe = LucideIconData._(IconData(57576, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData goal = LucideIconData._(IconData(58533, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData golfBall = LucideIconData._(IconData(59570, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData gpu = LucideIconData._(IconData(58986, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData grab = LucideIconData._(IconData(57830, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData graduationCap = LucideIconData._(IconData(57908, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1179,6 +1186,8 @@ class LucideIcons {
   static const IconData iceCreamBowl = LucideIconData._(IconData(58279, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData iceCreamCone = LucideIconData._(IconData(58195, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData iceCream = LucideIconData._(IconData(58195, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData iceHockey = LucideIconData._(IconData(59329, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData iceSkate = LucideIconData._(IconData(59571, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData idCardLanyard = LucideIconData._(IconData(58992, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData idCard = LucideIconData._(IconData(58903, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData imageDown = LucideIconData._(IconData(58684, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1906,6 +1915,7 @@ class LucideIcons {
   static const IconData shrink = LucideIconData._(IconData(57888, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData shrub = LucideIconData._(IconData(58094, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData shuffle = LucideIconData._(IconData(57694, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData shuttlecock = LucideIconData._(IconData(59572, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData sidebarClose = LucideIconData._(IconData(57884, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData sidebarOpen = LucideIconData._(IconData(57885, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData sidebar = LucideIconData._(IconData(57642, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -2179,6 +2189,7 @@ class LucideIcons {
   static const IconData tableOfContents = LucideIconData._(IconData(58910, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tableProperties = LucideIconData._(IconData(58587, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tableRowsSplit = LucideIconData._(IconData(58826, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData tableTennis = LucideIconData._(IconData(59573, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData table = LucideIconData._(IconData(57725, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tabletSmartphone = LucideIconData._(IconData(58634, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tablet = LucideIconData._(IconData(57726, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -2195,6 +2206,7 @@ class LucideIcons {
   static const IconData tangent = LucideIconData._(IconData(58670, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData target = LucideIconData._(IconData(57728, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData telescope = LucideIconData._(IconData(58821, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData tennisBall = LucideIconData._(IconData(59574, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tentTree = LucideIconData._(IconData(58683, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tent = LucideIconData._(IconData(57895, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData terminalSquare = LucideIconData._(IconData(57866, fontFamily: _fontFamily, fontPackage: _fontPackage));
