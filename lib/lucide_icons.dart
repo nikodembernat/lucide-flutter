@@ -358,6 +358,8 @@ class LucideIcons {
   static const IconData bubbles = LucideIconData._(IconData(58964, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData bugOff = LucideIconData._(IconData(58637, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData bugPlay = LucideIconData._(IconData(58638, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData bugStop = LucideIconData._(IconData(59594, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData bugX = LucideIconData._(IconData(59595, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData bug = LucideIconData._(IconData(57868, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData building2 = LucideIconData._(IconData(58000, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData buildingComplexPlus = LucideIconData._(IconData(59243, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1108,6 +1110,9 @@ class LucideIcons {
   static const IconData grid3x2 = LucideIconData._(IconData(58991, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData grid3x3Off = LucideIconData._(IconData(59448, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData grid3x3 = LucideIconData._(IconData(57577, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData gridLinesHorizontal = LucideIconData._(IconData(59596, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData gridLinesVertical = LucideIconData._(IconData(59597, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData gridLines = LucideIconData._(IconData(59598, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData grid = LucideIconData._(IconData(57577, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData gripHorizontal = LucideIconData._(IconData(57578, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData gripVertical = LucideIconData._(IconData(57579, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1131,6 +1136,7 @@ class LucideIcons {
   static const IconData hand = LucideIconData._(IconData(57815, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData handbag = LucideIconData._(IconData(59017, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData handleBottomRight = LucideIconData._(IconData(59293, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData handsFolded = LucideIconData._(IconData(59599, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData handshake = LucideIconData._(IconData(58816, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData hardDriveDownload = LucideIconData._(IconData(58597, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData hardDriveUpload = LucideIconData._(IconData(58598, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1182,6 +1188,7 @@ class LucideIcons {
   static const IconData houseCog = LucideIconData._(IconData(59272, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData houseHeart = LucideIconData._(IconData(59029, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData housePlug = LucideIconData._(IconData(58864, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData housePlusCenter = LucideIconData._(IconData(59600, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData housePlus = LucideIconData._(IconData(58865, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData houseWifi = LucideIconData._(IconData(58940, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData house = LucideIconData._(IconData(57589, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1553,6 +1560,8 @@ class LucideIcons {
   static const IconData navigation2Off = LucideIconData._(IconData(58023, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData navigation2 = LucideIconData._(IconData(57636, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData navigationOff = LucideIconData._(IconData(58024, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData navigationVerticalOff = LucideIconData._(IconData(58023, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData navigationVertical = LucideIconData._(IconData(57636, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData navigation = LucideIconData._(IconData(57635, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData nepaliRupee = LucideIconData._(IconData(59265, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData network = LucideIconData._(IconData(57637, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1778,6 +1787,7 @@ class LucideIcons {
   static const IconData rectangleHorizontalPlus = LucideIconData._(IconData(59536, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData rectangleHorizontal = LucideIconData._(IconData(58230, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData rectangleLandscapePlay = LucideIconData._(IconData(59520, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData rectangleVerticalArrowDown = LucideIconData._(IconData(59601, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData rectangleVertical = LucideIconData._(IconData(58231, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData recycle = LucideIconData._(IconData(58089, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData redo2 = LucideIconData._(IconData(58016, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1879,6 +1889,7 @@ class LucideIcons {
   static const IconData searchCode = LucideIconData._(IconData(58539, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData searchExclamationPoint = LucideIconData._(IconData(59111, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData searchSlash = LucideIconData._(IconData(58540, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData searchSparkles = LucideIconData._(IconData(59593, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData searchX = LucideIconData._(IconData(58541, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData search = LucideIconData._(IconData(57681, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData section = LucideIconData._(IconData(58856, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -2381,6 +2392,7 @@ class LucideIcons {
   static const IconData userRoundSearch = LucideIconData._(IconData(58744, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRoundShield = LucideIconData._(IconData(59346, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRoundStar = LucideIconData._(IconData(59298, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData userRoundStethoscope = LucideIconData._(IconData(59602, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRoundX = LucideIconData._(IconData(58477, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRound = LucideIconData._(IconData(58472, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userSearch = LucideIconData._(IconData(58745, fontFamily: _fontFamily, fontPackage: _fontPackage));
