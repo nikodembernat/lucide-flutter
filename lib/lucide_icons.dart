@@ -392,12 +392,15 @@ class LucideIcons {
   static const IconData calendarPlus2 = LucideIconData._(IconData(58806, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarPlus = LucideIconData._(IconData(58044, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarRange = LucideIconData._(IconData(58045, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData calendarRss = LucideIconData._(IconData(59603, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarSearch = LucideIconData._(IconData(58118, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarSync = LucideIconData._(IconData(58934, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarX2 = LucideIconData._(IconData(58047, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarX = LucideIconData._(IconData(58046, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendar = LucideIconData._(IconData(57443, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendars = LucideIconData._(IconData(59047, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData camcorderOff = LucideIconData._(IconData(59604, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData camcorder = LucideIconData._(IconData(59605, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData cameraOff = LucideIconData._(IconData(57445, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData camera = LucideIconData._(IconData(57444, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData canSoda = LucideIconData._(IconData(59221, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1202,6 +1205,7 @@ class LucideIcons {
   static const IconData idCardLanyard = LucideIconData._(IconData(58992, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData idCard = LucideIconData._(IconData(58903, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData imageDown = LucideIconData._(IconData(58684, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData imageExclamationPoint = LucideIconData._(IconData(59606, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData imageMinus = LucideIconData._(IconData(57846, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData imageOff = LucideIconData._(IconData(57792, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData imagePlay = LucideIconData._(IconData(58847, fontFamily: _fontFamily, fontPackage: _fontPackage));
