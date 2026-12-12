@@ -260,6 +260,7 @@ class LucideIcons {
   static const IconData betweenVerticalEnd = LucideIconData._(IconData(58771, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData betweenVerticalStart = LucideIconData._(IconData(58772, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData bicepsFlexed = LucideIconData._(IconData(58859, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData bigWave = LucideIconData._(IconData(59607, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData bike = LucideIconData._(IconData(57810, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData binary = LucideIconData._(IconData(57842, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData binoculars = LucideIconData._(IconData(58913, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1189,6 +1190,7 @@ class LucideIcons {
   static const IconData houseArrowLeft = LucideIconData._(IconData(59506, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData houseArrowRight = LucideIconData._(IconData(59507, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData houseCog = LucideIconData._(IconData(59272, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData houseCrackGround = LucideIconData._(IconData(59608, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData houseHeart = LucideIconData._(IconData(59029, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData housePlug = LucideIconData._(IconData(58864, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData housePlusCenter = LucideIconData._(IconData(59600, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -2434,6 +2436,7 @@ class LucideIcons {
   static const IconData virusOff = LucideIconData._(IconData(59228, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData virus = LucideIconData._(IconData(59229, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData voicemail = LucideIconData._(IconData(57768, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData volcano = LucideIconData._(IconData(59609, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData volleyball = LucideIconData._(IconData(58927, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData volume1 = LucideIconData._(IconData(57770, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData volume2 = LucideIconData._(IconData(57771, fontFamily: _fontFamily, fontPackage: _fontPackage));
