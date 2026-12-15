@@ -549,6 +549,7 @@ class LucideIcons {
   static const IconData circleDashedCheck = LucideIconData._(IconData(59230, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circleDashed = LucideIconData._(IconData(58544, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circleDivide = LucideIconData._(IconData(57469, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData circleDollarSignOff = LucideIconData._(IconData(59610, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circleDollarSign = LucideIconData._(IconData(58493, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circleDotDashed = LucideIconData._(IconData(58545, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circleDot = LucideIconData._(IconData(58181, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -606,6 +607,7 @@ class LucideIcons {
   static const IconData circleSlash2 = LucideIconData._(IconData(57875, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circleSlash = LucideIconData._(IconData(58370, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circleSlashed = LucideIconData._(IconData(57875, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData circleSmallOff = LucideIconData._(IconData(59611, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circleSmall = LucideIconData._(IconData(58944, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circleSpeedLines = LucideIconData._(IconData(59522, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circleStar = LucideIconData._(IconData(59021, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -614,6 +616,7 @@ class LucideIcons {
   static const IconData circleUser = LucideIconData._(IconData(58465, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circleX = LucideIconData._(IconData(57476, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circle = LucideIconData._(IconData(57462, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData circlesSmall = LucideIconData._(IconData(59612, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData circuitBoard = LucideIconData._(IconData(58371, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData citrus = LucideIconData._(IconData(58229, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData clapperboard = LucideIconData._(IconData(58011, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -655,6 +658,7 @@ class LucideIcons {
   static const IconData clockExclamationPoint = LucideIconData._(IconData(58922, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData clockFading = LucideIconData._(IconData(58954, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData clockPlus = LucideIconData._(IconData(58983, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData clockX = LucideIconData._(IconData(59613, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData clock = LucideIconData._(IconData(57479, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData closedCaption = LucideIconData._(IconData(59018, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData cloudAlert = LucideIconData._(IconData(58931, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -814,6 +818,7 @@ class LucideIcons {
   static const IconData droplets = LucideIconData._(IconData(57525, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData drum = LucideIconData._(IconData(58717, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData drumstick = LucideIconData._(IconData(57947, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData duck = LucideIconData._(IconData(59614, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData dumbbell = LucideIconData._(IconData(58273, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData earOff = LucideIconData._(IconData(58243, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData ear = LucideIconData._(IconData(58242, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -985,6 +990,7 @@ class LucideIcons {
   static const IconData foldVertical = LucideIconData._(IconData(58428, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData folderArchive = LucideIconData._(IconData(58157, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData folderBookmark = LucideIconData._(IconData(59121, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData folderBox = LucideIconData._(IconData(59615, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData folderCheck = LucideIconData._(IconData(58158, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData folderClock = LucideIconData._(IconData(58159, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData folderClosed = LucideIconData._(IconData(58160, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1128,6 +1134,7 @@ class LucideIcons {
   static const IconData halfNote = LucideIconData._(IconData(58187, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData ham = LucideIconData._(IconData(58839, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData hamburger = LucideIconData._(IconData(58981, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData hammerBallPeen = LucideIconData._(IconData(59616, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData hammer = LucideIconData._(IconData(57580, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData handCoins = LucideIconData._(IconData(58808, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData handFist = LucideIconData._(IconData(59019, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1920,6 +1927,7 @@ class LucideIcons {
   static const IconData shell = LucideIconData._(IconData(58615, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData shelvingUnit = LucideIconData._(IconData(59074, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData shieldAlert = LucideIconData._(IconData(57854, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData shieldArrowRightEnter = LucideIconData._(IconData(59617, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData shieldBan = LucideIconData._(IconData(57689, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData shieldCheck = LucideIconData._(IconData(57855, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData shieldClose = LucideIconData._(IconData(57856, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -2228,6 +2236,7 @@ class LucideIcons {
   static const IconData tableCellsSplit = LucideIconData._(IconData(58824, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tableColumnsSplit = LucideIconData._(IconData(58825, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tableConfig = LucideIconData._(IconData(58977, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData tableDictionary = LucideIconData._(IconData(59618, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tableOfContents = LucideIconData._(IconData(58910, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tableProperties = LucideIconData._(IconData(58587, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tableRowsSplit = LucideIconData._(IconData(58826, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -2338,6 +2347,7 @@ class LucideIcons {
   static const IconData trianglesCenterlineDashedHorizontal = LucideIconData._(IconData(58206, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData trianglesCenterlineDashedVertical = LucideIconData._(IconData(58208, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData trophy = LucideIconData._(IconData(58227, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData trowel = LucideIconData._(IconData(59619, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData truckElectric = LucideIconData._(IconData(58975, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData truck = LucideIconData._(IconData(57748, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tubeLotion = LucideIconData._(IconData(59270, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -2385,6 +2395,7 @@ class LucideIcons {
   static const IconData userPen = LucideIconData._(IconData(58876, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userPlus2 = LucideIconData._(IconData(58476, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userPlus = LucideIconData._(IconData(57762, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData userQuestionMark = LucideIconData._(IconData(59620, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRoundArrowLeft = LucideIconData._(IconData(59156, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRoundCheck = LucideIconData._(IconData(58473, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRoundClock = LucideIconData._(IconData(59521, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -2395,6 +2406,7 @@ class LucideIcons {
   static const IconData userRoundMinus = LucideIconData._(IconData(58475, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRoundPen = LucideIconData._(IconData(58877, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRoundPlus = LucideIconData._(IconData(58476, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData userRoundQuestionMark = LucideIconData._(IconData(59621, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRoundSearch = LucideIconData._(IconData(58744, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRoundShield = LucideIconData._(IconData(59346, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userRoundStar = LucideIconData._(IconData(59298, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -2452,6 +2464,7 @@ class LucideIcons {
   static const IconData wand2 = LucideIconData._(IconData(58199, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData wandSparkles = LucideIconData._(IconData(58199, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData wand = LucideIconData._(IconData(57926, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData wardrobe = LucideIconData._(IconData(59622, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData warehouseWaves = LucideIconData._(IconData(59512, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData warehouse = LucideIconData._(IconData(58342, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData washingMachine = LucideIconData._(IconData(58768, fontFamily: _fontFamily, fontPackage: _fontPackage));
