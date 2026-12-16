@@ -1293,6 +1293,7 @@ class LucideIcons {
   static const IconData layout = LucideIconData._(IconData(57644, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData leaf = LucideIconData._(IconData(58078, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData leafyGreen = LucideIconData._(IconData(58479, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData leather = LucideIconData._(IconData(59623, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData lectern = LucideIconData._(IconData(58857, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData lensConcave = LucideIconData._(IconData(59063, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData lensConvex = LucideIconData._(IconData(59064, fontFamily: _fontFamily, fontPackage: _fontPackage));
