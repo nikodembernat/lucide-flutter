@@ -830,6 +830,7 @@ class LucideIcons {
   static const IconData edit2 = LucideIconData._(IconData(57647, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData edit3 = LucideIconData._(IconData(57648, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData edit = LucideIconData._(IconData(57714, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData eggCrack = LucideIconData._(IconData(59624, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData eggFried = LucideIconData._(IconData(58193, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData eggOff = LucideIconData._(IconData(58261, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData egg = LucideIconData._(IconData(57949, fontFamily: _fontFamily, fontPackage: _fontPackage));
