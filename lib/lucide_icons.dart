@@ -1265,6 +1265,8 @@ class LucideIcons {
   static const IconData languages = LucideIconData._(IconData(57598, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData laptop2 = LucideIconData._(IconData(57816, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData laptopMinimalCheck = LucideIconData._(IconData(58930, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData laptopMinimalOff = LucideIconData._(IconData(59625, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData laptopMinimalX = LucideIconData._(IconData(59626, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData laptopMinimal = LucideIconData._(IconData(57816, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData laptop = LucideIconData._(IconData(57805, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData laser = LucideIconData._(IconData(59340, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1294,6 +1296,7 @@ class LucideIcons {
   static const IconData layout = LucideIconData._(IconData(57644, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData leaf = LucideIconData._(IconData(58078, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData leafyGreen = LucideIconData._(IconData(58479, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData leatherOff = LucideIconData._(IconData(59627, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData leather = LucideIconData._(IconData(59623, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData lectern = LucideIconData._(IconData(58857, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData lensConcave = LucideIconData._(IconData(59063, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1655,6 +1658,7 @@ class LucideIcons {
   static const IconData panelsTopLeft = LucideIconData._(IconData(57644, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData paperBag = LucideIconData._(IconData(59165, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData paperclip = LucideIconData._(IconData(57645, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData parallelogram = LucideIconData._(IconData(59628, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData parasol = LucideIconData._(IconData(59133, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData parentheses = LucideIconData._(IconData(58436, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData park = LucideIconData._(IconData(59255, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -1903,6 +1907,7 @@ class LucideIcons {
   static const IconData searchCheck = LucideIconData._(IconData(58538, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData searchCode = LucideIconData._(IconData(58539, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData searchExclamationPoint = LucideIconData._(IconData(59111, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData searchPlus = LucideIconData._(IconData(59629, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData searchSlash = LucideIconData._(IconData(58540, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData searchSparkles = LucideIconData._(IconData(59593, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData searchX = LucideIconData._(IconData(58541, fontFamily: _fontFamily, fontPackage: _fontPackage));
