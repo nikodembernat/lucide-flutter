@@ -190,6 +190,7 @@ class LucideIcons {
   static const IconData badgeInfo = LucideIconData._(IconData(58487, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData badgeJapaneseYen = LucideIconData._(IconData(58642, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData badgeMinus = LucideIconData._(IconData(58488, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData badgeOff = LucideIconData._(IconData(59630, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData badgePercent = LucideIconData._(IconData(58489, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData badgePlus = LucideIconData._(IconData(58490, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData badgePoundSterling = LucideIconData._(IconData(58643, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -384,7 +385,10 @@ class LucideIcons {
   static const IconData calendarChevronsRight = LucideIconData._(IconData(59244, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarClock = LucideIconData._(IconData(58116, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarCog = LucideIconData._(IconData(58861, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData calendarDayFirst = LucideIconData._(IconData(59631, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData calendarDayLast = LucideIconData._(IconData(59632, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarDays = LucideIconData._(IconData(58041, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData calendarDot = LucideIconData._(IconData(59633, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarFold = LucideIconData._(IconData(58804, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarHeart = LucideIconData._(IconData(58117, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData calendarMinus2 = LucideIconData._(IconData(58805, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -417,7 +421,9 @@ class LucideIcons {
   static const IconData captions = LucideIconData._(IconData(58276, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData carBattery = LucideIconData._(IconData(59189, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData carFront = LucideIconData._(IconData(58621, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData carPlug = LucideIconData._(IconData(59634, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData carTaxiFront = LucideIconData._(IconData(58622, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData carZap = LucideIconData._(IconData(59635, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData car = LucideIconData._(IconData(57813, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData caravan = LucideIconData._(IconData(58681, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData cardSim = LucideIconData._(IconData(58993, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -2252,6 +2258,7 @@ class LucideIcons {
   static const IconData tabletSmartphone = LucideIconData._(IconData(58634, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tablet = LucideIconData._(IconData(57726, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tablets = LucideIconData._(IconData(58302, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData tagCog = LucideIconData._(IconData(59636, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tagPlus = LucideIconData._(IconData(59154, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tagX = LucideIconData._(IconData(59155, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData tag = LucideIconData._(IconData(57727, fontFamily: _fontFamily, fontPackage: _fontPackage));
@@ -2391,6 +2398,7 @@ class LucideIcons {
   static const IconData userCheck = LucideIconData._(IconData(57760, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userCircle2 = LucideIconData._(IconData(58466, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userCircle = LucideIconData._(IconData(58465, fontFamily: _fontFamily, fontPackage: _fontPackage));
+  static const IconData userClock = LucideIconData._(IconData(59637, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userCog2 = LucideIconData._(IconData(58474, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userCog = LucideIconData._(IconData(58178, fontFamily: _fontFamily, fontPackage: _fontPackage));
   static const IconData userExclamationPoint = LucideIconData._(IconData(59451, fontFamily: _fontFamily, fontPackage: _fontPackage));
